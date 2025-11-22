@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+/* basic reset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* spacing for sections (header fixed) */
+.section-padding {
+    padding-top: 90px;
+    padding-bottom: 40px;
+}
+
+/* home background */
+.bg-container {
+    height: calc(100vh - 90px);
+    background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=1600&auto=format&fit=crop');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* home card */
+.home-card {
+    max-width: 720px;
+    padding: 28px;
+    text-align: center;
+}
+
+.home-title {
+    margin: 0 0 8px 0;
+    color: #ffd36b;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.home-desc {
+    margin: 0 0 14px 0;
+    color: #ddd;
+    font-size: 16px;
+}
+
+/* main button */
+.main-btn {
+    background: #ff7a59;
+    color: #111;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* explore area */
+.explore-bg {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.explore-heading {
+    color: #ffd36b;
+    font-size: 28px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+/* each explore card (simple layout) */
+.explore-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    margin-bottom: 14px;
+    cursor: pointer;
+}
+
+.card-title {
+    margin: 0 0 6px 0;
+    color: #7ef3d8;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.card-desc {
+    margin: 0;
+    color: #d0d0d0;
+    font-size: 14px;
+}
+
+/* images in cards */
+.card-img {
+    width: 160px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* detail area */
+.detail-bg {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.detail-heading {
+    color: #ffd36b;
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+/* carousel images rounded */
+.detail-card .carousel-inner img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* detail text */
+.detail-title {
+    color: #ff7a59;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.detail-desc {
+    color: #ddd;
+    margin: 6px 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* footer */
+.footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    color: #888;
+}
+
+/* mobile: stack columns */
+@media (max-width: 767px) {
+    .card-img {
+        width: 120px;
+        height: 80px;
+    }
+
+    .detail-card {
+        flex-direction: column;
+    }
+
+    .bg-container {
+        height: auto;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .home-title {
+        font-size: 28px;
+    }
+}
+
+/* small hover effect */
+.explore-card:hover {
+    transform: translateY(-4px);
+    transition: transform 0.18s ease-in-out;
+}
+
+.place-card:hover img {
+    transform: scale(1.05);
+}

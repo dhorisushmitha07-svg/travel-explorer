@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel Explorer</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Custom CSS -->
+    
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <a class="navbar-brand" style="cursor:pointer" onclick="showSection('home')">Travel Explorer</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" onclick="showSection('home')">Home</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showSection('explore')">Explore</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showSection('bali')">Bali</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showSection('santorini')">Santorini</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showSection('swiss')">Swiss Alps</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showSection('kyoto')">Kyoto</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showSection('contact')">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="section-padding">
+        <div class="bg-container d-flex align-items-center justify-content-center text-center">
+            <div class="home-card">
+                <h1 class="home-title">Welcome to Travel Explorer</h1>
+                <p class="home-desc">Click Get Started to open the Explore section and view details.</p>
+                <button class="main-btn" onclick="showSection('explore')">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPLORE (cards) -->
+    <section id="explore" class="section-padding" style="display:none;">
+        <div class="container explore-bg">
+            <h2 class="explore-heading text-center">Top Destinations</h2>
+
+            <div class="explore-card" role="button" tabindex="0" onclick="showSection('bali')">
+                <div>
+                    <h3 class="card-title">Bali, Indonesia</h3>
+                    <p class="card-desc">Tropical beaches, temples, rice terraces — a mix of culture and nature.</p>
+                </div>
+                <img class="card-img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="Bali">
+            </div>
+
+            <div class="explore-card" role="button" tabindex="0" onclick="showSection('santorini')">
+                <div>
+                    <h3 class="card-title">Santorini, Greece</h3>
+                    <p class="card-desc">Cliffside villages, blue domes, and famous sunsets over the caldera.</p>
+                </div>
+                <img class="card-img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Santorini">
+            </div>
+
+            <div class="explore-card" role="button" tabindex="0" onclick="showSection('swiss')">
+                <div>
+                    <h3 class="card-title">Swiss Alps</h3>
+                    <p class="card-desc">Snowy peaks, alpine lakes, scenic trains — outdoor paradise year-round.</p>
+                </div>
+                <img class="card-img" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" alt="Swiss Alps">
+            </div>
+
+            <div class="explore-card" role="button" tabindex="0" onclick="showSection('kyoto')">
+                <div>
+                    <h3 class="card-title">Kyoto, Japan</h3>
+                    <p class="card-desc">Ancient temples, bamboo forests, and seasonal cherry blossoms.</p>
+                </div>
+                <img class="card-img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop" alt="Kyoto">
+            </div>
+            <div class="text-center mt-3">
+                <button class="btn btn-primary" onclick="showSection('home')">Back</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAIL: BALI (images left, content right) -->
+    <section id="bali" class="section-padding" style="display:none;">
+        <div class="container detail-bg">
+            <h2 class="detail-heading">Bali, Indonesia</h2>
+
+            <div class="row detail-card align-items-start">
+                <div class="col-md-6">
+                    <div id="baliCarousel" class="carousel slide" data-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1592364395653-83e648b20cc2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100">
+                            </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#baliCarousel" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#baliCarousel" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <h3 class="detail-title">Bali — Quick info</h3>
+                    <p class="detail-desc">1. Warm tropical climate and many beaches.</p>
+                    <p class="detail-desc">2. Famous temples like Tanah Lot and Uluwatu.</p>
+                    <p class="detail-desc">3. Ubud is the cultural and arts center.</p>
+                    <p class="detail-desc">4. Rice terraces create beautiful landscapes.</p>
+                    <p class="detail-desc">5. Traditional dances and ceremonies are common.</p>
+                    <p class="detail-desc">6. Great local food and markets to explore.</p>
+                    <p class="detail-desc">7. Snorkeling and surfing are popular activities.</p>
+                    <p class="detail-desc">8. Best time: April to October (drier months).</p>
+                    <p class="detail-desc">9. Many affordable guesthouses and resorts available.</p>
+                    <p class="detail-desc">10. Respect local customs when visiting temples.</p>
+
+                    <div class="mt-2">
+                        <a class="btn btn-info" href="https://en.wikipedia.org/wiki/Bali" target="_blank">More →</a>
+                        <button class="btn btn-primary" onclick="showSection('explore')">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAIL: SANTORINI -->
+    <section id="santorini" class="section-padding" style="display:none;">
+        <div class="container detail-bg">
+            <h2 class="detail-heading">Santorini, Greece</h2>
+
+            <div class="row detail-card align-items-start">
+                <div class="col-md-6">
+                    <div id="santoriniCarousel" class="carousel slide" data-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#santoriniCarousel" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#santoriniCarousel" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <h3 class="detail-title">Santorini — Quick info</h3>
+                    <p class="detail-desc">1. Known for white houses and blue domes.</p>
+                    <p class="detail-desc">2. Famous sunset views from Oia village.</p>
+                    <p class="detail-desc">3. Volcanic caldera and dramatic cliffs.</p>
+                    <p class="detail-desc">4. Local wines and Mediterranean cuisine.</p>
+                    <p class="detail-desc">5. Best months: May to September for good weather.</p>
+                    <p class="detail-desc">6. Cruise stops are common for island tours.</p>
+                    <p class="detail-desc">7. Good for photography and romantic trips.</p>
+                    <p class="detail-desc">8. Short walking paths connecting small villages.</p>
+                    <p class="detail-desc">9. Watch for crowded sunset spots in peak season.</p>
+                    <p class="detail-desc">10. Small beaches with black or red sand.</p>
+
+                    <div class="mt-2">
+                        <a class="btn btn-info" href="https://en.wikipedia.org/wiki/Santorini" target="_blank">More →</a>
+                        <button class="btn btn-primary" onclick="showSection('explore')">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAIL: SWISS ALPS -->
+    <section id="swiss" class="section-padding" style="display:none;">
+        <div class="container detail-bg">
+            <div class="place-card" onclick="showSection('santorini')">
+                <h2 class="detail-heading">Swiss Alps</h2>
+
+                <div class="row detail-card align-items-start">
+                    <div class="col-md-6">
+                        <div id="swissCarousel" class="carousel slide" data-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1511732353086-5f3b6d88f5d3?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                                </div>
+                            </div>
+                            <a class="carousel-control-prev" href="#swissCarousel" role="button" data-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </a>
+                            <a class="carousel-control-next" href="#swissCarousel" role="button" data-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h3 class="detail-title">Swiss Alps — Quick info</h3>
+                        <p class="detail-desc">1. Snow-capped peaks and alpine meadows.</p>
+                        <p class="detail-desc">2. Famous resorts like Zermatt and St. Moritz.</p>
+                        <p class="detail-desc">3. Scenic train routes such as the Glacier Express.</p>
+                        <p class="detail-desc">4. Hiking in summer and skiing in winter.</p>
+                        <p class="detail-desc">5. Lakes with crystal-clear water and vistas.</p>
+                        <p class="detail-desc">6. Swiss chocolates and cozy mountain lodges.</p>
+                        <p class="detail-desc">7. Good public transport between towns.</p>
+                        <p class="detail-desc">8. Fresh mountain air and scenic walks.</p>
+                        <p class="detail-desc">9. Pack warm layers even in summer at high altitudes.</p>
+                        <p class="detail-desc">10. Ideal for nature lovers and photographers.</p>
+
+                        <div class="mt-2">
+                            <a class="btn btn-info" href="https://en.wikipedia.org/wiki/Swiss_Alps" target="_blank">More →</a>
+                            <button class="btn btn-primary" onclick="showSection('explore')">Back</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- DETAIL: KYOTO -->
+    <section id="kyoto" class="section-padding" style="display:none;">
+        <div class="container detail-bg">
+            <h2 class="detail-heading">Kyoto, Japan</h2>
+
+            <div class="row detail-card align-items-start">
+                <div class="col-md-6">
+                    <div id="kyotoCarousel" class="carousel slide" data-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1587370560942-ad2a04eabb6d?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" class="d-block w-100">
+                            </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#kyotoCarousel" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#kyotoCarousel" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <h3 class="detail-title">Kyoto — Quick info</h3>
+                    <p class="detail-desc">1. Ancient temples and shrines across the city.</p>
+                    <p class="detail-desc">2. Famous Fushimi Inari and its thousands of torii gates.</p>
+                    <p class="detail-desc">3. Bamboo forest in Arashiyama is a must-visit.</p>
+                    <p class="detail-desc">4. Seasonal cherry blossoms in spring.</p>
+                    <p class="detail-desc">5. Traditional tea houses and geisha districts.</p>
+                    <p class="detail-desc">6. Walkable historical neighborhoods and markets.</p>
+                    <p class="detail-desc">7. Excellent public transport and day trips.</p>
+                    <p class="detail-desc">8. Try local Kyoto cuisine and sweets.</p>
+                    <p class="detail-desc">9. Best times: spring and autumn for colors.</p>
+                    <p class="detail-desc">10. Respectful clothing and behavior in temples.</p>
+
+                    <div class="mt-2">
+                        <a class="btn btn-info" href="https://en.wikipedia.org/wiki/Kyoto" target="_blank">More →</a>
+                        <button class="btn btn-primary" onclick="showSection('explore')">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-padding" style="display:none;">
+        <div class="container detail-bg">
+            <h2 class="detail-heading">Contact</h2>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="detail-desc">Email: dhorisushmtha.gmail.com</p>
+                    <p class="detail-desc">Phone: +91 90000 00000</p>
+                    <p class="detail-desc">School / College: niat</p>
+                    <p class="detail-desc">Project: Travel Explorer — static website</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="detail-desc">Contact for more information.</p>
+                    <p class="detail-desc"></p>
+                    <p class="detail-desc">Thank you for viewing this project!</p>
+                </div>
+            </div>
+
+            <div class="mt-3">
+                <button class="btn btn-primary" onclick="showSection('home')">Back to Home</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer text-center py-3">© 2025 Travel Explorer</footer>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('section').forEach(function(s) {
+                s.style.display = 'none';
+            });
+            var el = document.getElementById(id);
+            if (el) {
+                el.style.display = 'block';
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+            showSection('home');
+        });
+    </script>
+
+</body>
+
+</html>
